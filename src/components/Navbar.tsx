@@ -12,6 +12,8 @@ const navItems = [
     { label: "Contact", href: "#contact" },
 ];
 
+const resumeUrl = "https://drive.google.com/file/d/1EC5SHb3ZqUA7F9miq8-OyhT2dPPw7c-W/view?usp=drive_link";
+
 export default function Navbar() {
     const [scrolled, setScrolled] = useState(false);
     const [mobileOpen, setMobileOpen] = useState(false);
@@ -66,7 +68,7 @@ export default function Navbar() {
                     <ThemeToggle />
                     {/* Resume button (desktop) */}
                     <a
-                        href="https://drive.google.com/file/d/1peQxsTBmcZ60MGaroUyKIBMSNrAukxmS/view?usp=sharing"
+                        href={resumeUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="rounded-full border border-primary/30 bg-primary/10 px-5 py-2 text-sm font-medium text-primary-light transition-all hover:bg-primary/20 hover:border-primary/50 hover:shadow-lg hover:shadow-primary/10"
@@ -121,7 +123,7 @@ export default function Navbar() {
                         </li>
                         <li className="mt-2 text-center">
                             <a
-                                href="https://drive.google.com/file/d/1peQxsTBmcZ60MGaroUyKIBMSNrAukxmS/view?usp=sharing"
+                                href={resumeUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex w-full items-center justify-center rounded-full border border-primary/30 bg-primary/10 px-5 py-2.5 text-sm font-medium text-primary-light"
