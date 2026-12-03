@@ -1,5 +1,6 @@
 import { useState, useEffect, type MouseEvent } from "react";
 import ScrollReveal from "./ScrollReveal";
+import ImageModal from "./ImageModal";
 import { CheckCircle2, Building2, ChevronLeft, ChevronRight } from "lucide-react";
 
 interface Project {
@@ -12,6 +13,22 @@ interface Project {
 }
 const projects: Project[] = [
     {
+        name: "Container Terminal Gate System",
+        description: "Truck multi gate system for container receiving & delivery at port terminals",
+        company: "Atria",
+        tech: "Node.js",
+        features: [
+            "Gate in & out transaction processing",
+            "Barrier, CCTV, RFID, QR & printer",
+            "Gate transaction monitoring",
+        ],
+        images: [
+            "/projects/terminal-gate-1.webp",
+            "/projects/terminal-gate-2.webp",
+            "/projects/terminal-gate-3.webp",
+        ],
+    },
+    {
         name: "Cosmetic Membership System",
         description: "Membership system for cosmetic products on marketplace",
         company: "Ordo Apps",
@@ -22,9 +39,9 @@ const projects: Project[] = [
             "Reward catalog & claim",
         ],
         images: [
-            "/projects/cosmetic-membership-1.png",
-            "/projects/cosmetic-membership-2.png",
-            "/projects/cosmetic-membership-3.png",
+            "/projects/cosmetic-membership-1.webp",
+            "/projects/cosmetic-membership-2.webp",
+            "/projects/cosmetic-membership-3.webp",
         ],
     },
     {
@@ -38,9 +55,9 @@ const projects: Project[] = [
             "Item inventory & reporting",
         ],
         images: [
-            "/projects/laundry-management-1.png",
-            "/projects/laundry-management-2.png",
-            "/projects/laundry-management-3.png",
+            "/projects/laundry-management-1.webp",
+            "/projects/laundry-management-2.webp",
+            "/projects/laundry-management-3.webp",
         ],
     },
     {
@@ -54,9 +71,9 @@ const projects: Project[] = [
             "Payment gateway integration",
         ],
         images: [
-            "/projects/digital-product-1.png",
-            "/projects/digital-product-2.png",
-            "/projects/digital-product-3.png",
+            "/projects/digital-product-1.webp",
+            "/projects/digital-product-2.webp",
+            "/projects/digital-product-3.webp",
         ],
     },
     {
@@ -70,9 +87,9 @@ const projects: Project[] = [
             "Live group chat",
         ],
         images: [
-            "/projects/vessel-service-1.png",
-            "/projects/vessel-service-2.png",
-            "/projects/vessel-service-3.png",
+            "/projects/vessel-service-1.webp",
+            "/projects/vessel-service-2.webp",
+            "/projects/vessel-service-3.webp",
         ],
     },
     {
@@ -86,9 +103,9 @@ const projects: Project[] = [
             "Payment gateway integration",
         ],
         images: [
-            "/projects/product-marketplace-1.png",
-            "/projects/product-marketplace-2.png",
-            "/projects/product-marketplace-3.png",
+            "/projects/product-marketplace-1.webp",
+            "/projects/product-marketplace-2.webp",
+            "/projects/product-marketplace-3.webp",
         ],
     },
     {
@@ -102,23 +119,24 @@ const projects: Project[] = [
             "Reporting & export PDF Excel",
         ],
         images: [
-            "/projects/pest-service-1.png",
-            "/projects/pest-service-2.png",
-            "/projects/pest-service-3.png",
+            "/projects/pest-service-1.webp",
+            "/projects/pest-service-2.webp",
+            "/projects/pest-service-3.webp",
         ],
     },
 ];
 
 const ProjectCarousel = ({ images, name }: { images: string[], name: string }) => {
     const [currentIndex, setCurrentIndex] = useState(0);
+    const [isOpen, setIsOpen] = useState(false);
 
     useEffect(() => {
-        if (images.length <= 1) return;
+        if (images.length <= 1 || isOpen) return;
         const interval = setInterval(() => {
             setCurrentIndex((prev) => (prev + 1) % images.length);
         }, 5000);
         return () => clearInterval(interval);
-    }, [images.length, currentIndex]);
+    }, [images.length, currentIndex, isOpen]);
 
     const nextImage = (e: MouseEvent) => {
         e.preventDefault();
@@ -140,7 +158,12 @@ const ProjectCarousel = ({ images, name }: { images: string[], name: string }) =
                     className={`absolute inset-0 transition-opacity duration-1000 ${idx === currentIndex ? "opacity-100 z-10" : "opacity-0 z-0 delay-300"
                         }`}
                 >
-                    <a href={img} target="_blank" rel="noopener noreferrer" className="block w-full h-full">
+                    <button
+                        type="button"
+                        onClick={() => setIsOpen(true)}
+                        aria-label={`View ${name} screenshot ${idx + 1}`}
+                        className="block w-full h-full cursor-zoom-in"
+                    >
                         <img
                             src={img}
                             alt={`${name} screenshot ${idx + 1}`}
@@ -150,7 +173,7 @@ const ProjectCarousel = ({ images, name }: { images: string[], name: string }) =
                             loading="lazy"
                             decoding="async"
                         />
-                    </a>
+                    </button>
                 </div>
             ))}
 
@@ -182,6 +205,16 @@ const ProjectCarousel = ({ images, name }: { images: string[], name: string }) =
                         ))}
                     </div>
                 </>
+            )}
+
+            {isOpen && (
+                <ImageModal
+                    images={images}
+                    index={currentIndex}
+                    name={name}
+                    onChange={setCurrentIndex}
+                    onClose={() => setIsOpen(false)}
+                />
             )}
         </div>
     );

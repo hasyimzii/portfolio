@@ -25,6 +25,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 ```
 index.html          page metadata and entry point
 public/             images, favicon, and other static files
+originals/          source PNGs of the WebP images (not deployed)
 src/
   main.tsx          React entry
   App.tsx           page layout

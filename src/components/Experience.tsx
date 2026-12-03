@@ -17,10 +17,10 @@ const experiences: ExperienceItem[] = [
         period: "Jul 2026 — Present",
         location: "Surabaya, Indonesia",
         points: [
-            "Developed and optimized enterprise-grade backend systems using ASP.NET and Node.js to support critical port logistics and supply chain management applications.",
-            "Engineered robust APIs and integration modules to streamline port operations, including cargo tracking, vessel scheduling, or inventory management systems.",
-            "Optimized database performance by fine-tuning complex SQL queries, stored procedures, and indexing strategies in both Oracle and PostgreSQL environments to minimize system latency.",
-            "Collaborated with cross-functional teams to translate complex maritime and logistics business logic into clean, scalable, and maintainable code.",
+            "Developed a system handling 150+ trucks per day in 24/7 operation, integrating barriers, CCTV, RFID, QR scanners, and printers.",
+            "Optimized Oracle database stored procedures, reducing response time by 50%.",
+            "Set up Docker-based CI/CD for a microservices project consisting of 1 frontend, 3 backend services, and 3 PostgreSQL databases on AWS.",
+            "Built backend services and APIs for port logistics and supply chain operations using ASP.NET, Node.js, TypeScript, and Go.",
         ],
     },
     {
@@ -30,10 +30,10 @@ const experiences: ExperienceItem[] = [
         period: "Dec 2023 — Jun 2026",
         location: "Surabaya, Indonesia",
         points: [
-            "Architected and deployed scalable backend systems and RESTful APIs using Laravel and Node.js, successfully powering 10+ web applications with high availability.",
-            "Engineered robust data pipelines and third-party integrations (Payment Gateways, Marketplace APIs, WhatsApp/Email Tokens), optimizing Excel/PDF exports up to 10,000+ rows without timeouts.",
-            "Designed and implemented asynchronous background job architectures and Redis-backed queues to handle high-frequency system updates and real-time alerts.",
-            "Optimized MySQL database performance and server response times, reducing API latency through complex query optimization, indexing, and strategic caching while proactively troubleshooting production bottlenecks.",
+            "Developed a system used by 280+ users across 24/7 shifts, with backend services powering both web and mobile apps.",
+            "Architected and deployed scalable backend systems and RESTful APIs using Laravel and Node.js, powering 10+ web applications.",
+            "Engineered data pipelines and third-party integrations (Payment Gateways, Marketplace APIs, WhatsApp/Email Tokens), optimizing Excel/PDF exports of 10,000+ rows without timeouts.",
+            "Implemented Redis-backed queues for high-frequency updates and real-time alerts, and reduced API latency through MySQL query optimization, indexing, and caching.",
         ],
     },
     {

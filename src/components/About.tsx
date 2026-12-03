@@ -22,16 +22,19 @@ export default function About() {
                             <p className="mb-6 text-base leading-relaxed text-muted sm:text-lg">
                                 I&apos;m a passionate <span className="font-semibold text-foreground">Software Engineer</span> based in Surabaya, Indonesia.
                                 With a strong foundation in{" "}
-                                <span className="text-primary-light">Node.js</span>, 
-                                <span className="text-primary-light">React</span>, {" "}
-                                <span className="text-primary-light">Laravel</span>, and{" "}
-                                <span className="text-primary-light">ASP.NET</span>. I specialize in
+                                <span className="text-primary-light">JavaScript</span>,{" "}
+                                <span className="text-primary-light">TypeScript</span>,{" "}
+                                <span className="text-primary-light">Go</span>,{" "}
+                                <span className="text-primary-light">PHP</span>,{" "}
+                                <span className="text-primary-light">C#</span>,{" "}
+                                and{" "}
+                                <span className="text-primary-light">Python</span>, I specialize in
                                 architecting and implementing scalable website systems and APIs.
                             </p>
                             <p className="mb-6 text-base leading-relaxed text-muted sm:text-lg">
                                 I&apos;m proficient in OOP, REST API design, database management, Redis,
                                 unit testing, logging, payment gateway integration, Git version control,
-                                WebSocket, Docker, and Nginx. I take pride in writing clean and maintainable code.
+                                WebSocket, microservices, CI/CD, AWS, Docker, and Nginx. I take pride in writing clean and maintainable code.
                             </p>
                             <p className="text-base leading-relaxed text-muted sm:text-lg">
                                 I hold a Bachelor&apos;s degree in Information Systems from Jember University

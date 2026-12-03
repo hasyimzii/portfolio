@@ -8,18 +8,26 @@ interface SkillCategory {
 
 const skillCategories: SkillCategory[] = [
     {
-        name: "Languages & Frameworks",
+        name: "Languages",
         icon: "💻",
         skills: [
             "JavaScript",
             "TypeScript",
-            "JQuery",
-            "React",
-            "Node.js",
+            "Go",
             "PHP",
-            "Laravel",
             "C#",
+            "Python",
+        ],
+    },
+    {
+        name: "Frameworks & Libraries",
+        icon: "🧩",
+        skills: [
+            "Node.js",
+            "React",
+            "Laravel",
             "ASP.NET",
+            "JQuery",
         ],
     },
     {
@@ -27,11 +35,11 @@ const skillCategories: SkillCategory[] = [
         icon: "⚙️",
         skills: [
             "RESTful APIs",
-            "OOP",
+            "Microservices",
             "WebSocket",
-            "Queue",
             "Payment Gateway",
             "Dependency Injection",
+            "Unit Testing",
         ],
     },
     {
@@ -53,15 +61,8 @@ const skillCategories: SkillCategory[] = [
             "Nginx",
             "GitHub",
             "GitLab",
-        ],
-    },
-    {
-        name: "Testing & Quality",
-        icon: "✅",
-        skills: [
-            "Unit Testing",
-            "Logging",
-            "Validation",
+            "CI/CD",
+            "AWS",
         ],
     },
     {

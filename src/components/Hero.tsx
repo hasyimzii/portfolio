@@ -4,14 +4,12 @@ export default function Hero() {
     const sectionRef = useRef<HTMLElement>(null);
     const [roleIndex, setRoleIndex] = useState(0);
     const roles = [
-        "Node.js", 
-        "React", 
-        "Laravel", 
-        "ASP.NET", 
-        "TypeScript", 
-        "JavaScript", 
+        "JavaScript",
+        "TypeScript",
+        "Go",
         "PHP",
         "C#",
+        "Python",
     ];
 
     useEffect(() => {
@@ -96,10 +94,14 @@ export default function Hero() {
                         className="mb-8 max-w-lg text-base leading-relaxed text-muted opacity-0 sm:text-lg"
                     >
                         Experienced in building scalable web applications using{" "}
-                        <span className="font-medium text-foreground">Node.js</span>, {" "}
-                        <span className="font-medium text-foreground">React</span>, {" "}
-                        <span className="font-medium text-foreground">Laravel</span>, and{" "}
-                        <span className="font-medium text-foreground">ASP.NET</span>.
+                        <span className="font-medium text-foreground">JavaScript</span>,{" "}
+                        <span className="font-medium text-foreground">TypeScript</span>,{" "}
+                        <span className="font-medium text-foreground">Go</span>,{" "}
+                        <span className="font-medium text-foreground">PHP</span>,{" "}
+                        <span className="font-medium text-foreground">C#</span>,{" "}
+                        and{" "}
+                        <span className="font-medium text-foreground">Python</span>,
+                        with microservices, CI/CD, and AWS.{" "}
                         Crafting clean, maintainable, and performant code.
                     </p>
 
@@ -181,7 +183,7 @@ export default function Hero() {
                 >
                     <div className="animate-pulse-glow relative h-64 w-64 overflow-hidden rounded-full border-2 border-primary/30 sm:h-80 sm:w-80">
                         <img
-                            src="/images/me.png"
+                            src="/images/me.webp"
                             alt="Muhammad Hasyim Asy'ari"
                             className="absolute inset-0 h-full w-full object-cover text-transparent"
                             decoding="async"
