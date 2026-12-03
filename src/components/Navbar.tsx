@@ -1,5 +1,3 @@
-"use client";
-
 import { useState, useEffect } from "react";
 import ThemeToggle from "./ThemeToggle";
 
@@ -123,7 +121,7 @@ export default function Navbar() {
                         </li>
                         <li className="mt-2 text-center">
                             <a
-                                href="https://drive.google.com/file/d/1mr-CyfdtHrCUSYiH4TB75v3mLgpT5zhp/view?usp=sharing"
+                                href="https://drive.google.com/file/d/1peQxsTBmcZ60MGaroUyKIBMSNrAukxmS/view?usp=sharing"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex w-full items-center justify-center rounded-full border border-primary/30 bg-primary/10 px-5 py-2.5 text-sm font-medium text-primary-light"

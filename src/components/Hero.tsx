@@ -1,6 +1,3 @@
-"use client";
-
-import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
 export default function Hero() {
@@ -183,13 +180,12 @@ export default function Hero() {
                     className="relative flex-shrink-0 opacity-0"
                 >
                     <div className="animate-pulse-glow relative h-64 w-64 overflow-hidden rounded-full border-2 border-primary/30 sm:h-80 sm:w-80">
-                        <Image
+                        <img
                             src="/images/me.png"
                             alt="Muhammad Hasyim Asy'ari"
-                            fill
-                            className="object-cover"
-                            sizes="(max-width: 640px) 256px, 320px"
-                            priority
+                            className="absolute inset-0 h-full w-full object-cover text-transparent"
+                            decoding="async"
+                            fetchPriority="high"
                         />
                     </div>
                     {/* Decorative ring */}

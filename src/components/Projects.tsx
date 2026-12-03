@@ -1,10 +1,6 @@
-"use client";
-
-import { useState, useEffect } from "react";
+import { useState, useEffect, type MouseEvent } from "react";
 import ScrollReveal from "./ScrollReveal";
 import { CheckCircle2, Building2, ChevronLeft, ChevronRight } from "lucide-react";
-
-import Image from "next/image";
 
 interface Project {
     name: string;
@@ -124,13 +120,13 @@ const ProjectCarousel = ({ images, name }: { images: string[], name: string }) =
         return () => clearInterval(interval);
     }, [images.length, currentIndex]);
 
-    const nextImage = (e: React.MouseEvent) => {
+    const nextImage = (e: MouseEvent) => {
         e.preventDefault();
         e.stopPropagation();
         setCurrentIndex((prev) => (prev + 1) % images.length);
     };
 
-    const prevImage = (e: React.MouseEvent) => {
+    const prevImage = (e: MouseEvent) => {
         e.preventDefault();
         e.stopPropagation();
         setCurrentIndex((prev) => (prev === 0 ? images.length - 1 : prev - 1));
@@ -145,12 +141,14 @@ const ProjectCarousel = ({ images, name }: { images: string[], name: string }) =
                         }`}
                 >
                     <a href={img} target="_blank" rel="noopener noreferrer" className="block w-full h-full">
-                        <Image
+                        <img
                             src={img}
                             alt={`${name} screenshot ${idx + 1}`}
                             width={375}
                             height={193}
-                            className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105"
+                            className="object-cover w-full h-full text-transparent transition-transform duration-500 group-hover:scale-105"
+                            loading="lazy"
+                            decoding="async"
                         />
                     </a>
                 </div>

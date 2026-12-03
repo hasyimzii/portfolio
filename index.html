@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Muhammad Hasyim Asy'ari — Software Engineer</title>
+    <meta name="description" content="Experienced in building scalable website using Laravel, Node.js, and ASP.NET. Crafting clean, maintainable, and performant code." />
+    <meta name="author" content="Muhammad Hasyim Asy'ari" />
+    <meta name="keywords" content="Software Engineer,Laravel,PHP,Next.js,Node.js,JavaScript,ASP.NET,C#,RESTful APIs,Full Stack" />
+
+    <meta property="og:title" content="Muhammad Hasyim Asy'ari — Software Engineer" />
+    <meta property="og:description" content="Experienced in building scalable website using Laravel, Node.js, and ASP.NET. Crafting clean, maintainable, and performant code." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Muhammad Hasyim Asy'ari — Software Engineer" />
+    <meta name="twitter:description" content="Experienced in building scalable website using Laravel, Node.js, and ASP.NET. Crafting clean, maintainable, and performant code." />
+
+    <link rel="icon" href="/favicon.ico" sizes="256x256" type="image/x-icon" />
+    <link rel="preload" href="/src/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/src/assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/images/me.png" as="image" fetchpriority="high" />
+
+    <!-- Apply the saved theme before the first paint (see src/theme/ThemeProvider.tsx) -->
+    <script>
+      (function () {
+        var theme = "light";
+        try {
+          theme = localStorage.getItem("theme") || theme;
+        } catch (e) {}
+        if (theme === "system") {
+          theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.classList.add(theme);
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+  </head>
+  <body class="antialiased font-sans">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
